@@ -1,0 +1,7 @@
+streamlit
+langchain>=1.0
+langchain-groq
+python-dotenv
+pandas
+openpyxl
+matplotlib
