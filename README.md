@@ -59,7 +59,7 @@ Le modèle de langage **ne calcule pas et ne dessine pas** : il choisit seulemen
 
 
  MODÈLE : lit le résumé JSON → rédige un commentaire en français
-```
+
 
 Le modèle ne voit pas l'image : c'est le **résumé chiffré** renvoyé par l'outil qui lui permet de la commenter sans inventer de chiffres.
 
